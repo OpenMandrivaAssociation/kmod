@@ -8,8 +8,8 @@
 
 Summary:	Utilities to load modules into the kernel
 Name:		kmod
-Version:	34.2
-Release:	2
+Version:	34.4
+Release:	1
 License:	LGPLv2.1+ and GPLv2+
 Group:		System/Kernel and hardware
 Url:		https://git.kernel.org/?p=utils/kernel/kmod/kmod.git;a=summary
